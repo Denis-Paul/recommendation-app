@@ -1,5 +1,5 @@
 GEM
-  remote: https://rubygems.org/
+  remote: http://rubygems.org/
   specs:
     actioncable (7.2.2.2)
       actionpack (= 7.2.2.2)
@@ -205,6 +205,8 @@ GEM
     rdoc (6.14.2)
       erb
       psych (>= 4.0.0)
+    redis-client (0.26.1)
+      connection_pool
     regexp_parser (2.11.2)
     reline (0.6.2)
       io-console (~> 0.5)
@@ -246,6 +248,12 @@ GEM
       rexml (~> 3.2, >= 3.2.5)
       rubyzip (>= 1.2.2, < 4.0)
       websocket (~> 1.0)
+    sidekiq (8.0.8)
+      connection_pool (>= 2.5.0)
+      json (>= 2.9.0)
+      logger (>= 1.6.2)
+      rack (>= 3.1.0)
+      redis-client (>= 0.23.2)
     sprockets (4.2.2)
       concurrent-ruby (~> 1.0)
       logger
@@ -297,6 +305,7 @@ DEPENDENCIES
   rails (~> 7.2.2, >= 7.2.2.2)
   rubocop-rails-omakase
   selenium-webdriver
+  sidekiq
   sprockets-rails
   sqlite3 (>= 1.4)
   stimulus-rails
@@ -305,4 +314,4 @@ DEPENDENCIES
   web-console
 
 BUNDLED WITH
-   2.5.19
+   2.4.1
